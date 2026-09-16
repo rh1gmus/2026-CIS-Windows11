@@ -133,5 +133,3 @@ function Invoke-Control23104 {
         Write-Log  "ERROR applying remediation for Control ID ${id}: $_"
     }
 }
-
-Export-ModuleMember -Function Invoke-Control23104

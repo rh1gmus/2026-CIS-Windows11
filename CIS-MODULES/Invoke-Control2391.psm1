@@ -81,5 +81,3 @@ function Invoke-Control2391 {
         Write-Log $msg
     }
 }
-
-Export-ModuleMember -Function Invoke-Control2391

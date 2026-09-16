@@ -128,5 +128,3 @@ function Invoke-Control23106 {
         if ($key) { $key.Close() }
     }
 }
-
-Export-ModuleMember -Function Invoke-Control23106
