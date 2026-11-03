@@ -1,0 +1,6 @@
+input/
+output/
+scan-export/
+templates/
+.claude/
+CLAUDE.md
