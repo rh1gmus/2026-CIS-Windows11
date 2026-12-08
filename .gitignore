@@ -1,7 +1,6 @@
-input/*
-input-archive/*
-output/*
-scan-export/*
-templates/*
+input/
+output/
+scan-export/
+templates/
 .claude/
 CLAUDE.md

@@ -1,0 +1,1 @@
+& $PSSCRIPTROOT\Invoke-Controls.ps1 -ApplyAll -Exclude 2219,2215,9
